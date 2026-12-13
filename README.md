@@ -26,7 +26,7 @@ The acceptance script creates disposable virtual environments and checks install
 
 ## Scope
 
-This repository includes source code, dependency locks, and synthetic tests. It does not distribute datasets, notebooks, or third-party wheels. The checks verify the bridge's behavior on the documented host configuration; they do not reproduce historical experiments or establish compatibility with other platforms.
+The repository provides the bridge source code, pinned dependency lists, and synthetic tests for checking the bridge on the supported Linux configuration. The [RC2 release](https://github.com/phialafei-commits/python-notebook-runtime-bridge-toolkit/releases/tag/v1.0.0-rc.2) includes a source snapshot, an offline wheelhouse, third-party source and license notices, and checksums.
 
 - [Installation and removal](INSTALL.md)
 - [Implementation notes](RELEASE_NOTES.md)
